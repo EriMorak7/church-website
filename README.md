@@ -1,75 +1,85 @@
-# Christ Heritage Tabernacle Ministries
+# Christ Heritage Tabernacle Ministries Website
 
-![Cinematic Preview](https://images.unsplash.com/photo-1510590337019-5ef8d3d32116?q=80&w=2070&auto=format&fit=crop)
+Official modern, responsive web application for **Christ Heritage Tabernacle Ministries (Ibadan, Nigeria)**.
 
-A premium, cinematic digital platform for **Christ Heritage Tabernacle Ministries**. This website is designed to provide an immersive, high-end experience that reflects the purity, power, and praise of our community.
+Built with clean **HTML5**, **CSS3**, **vanilla JavaScript**, and a lightweight **Node.js** server featuring live YouTube stream & sermon auto-synchronization.
 
-## 🎬 Cinematic Excellence
+---
 
-This project sets a new standard for church digital presence, featuring:
-- **Cinematic Dark Mode**: A deep, immersive palette with gold ambient accents.
-- **Dynamic Visuals**: Ken Burns background animations, film grain textures, and smooth shimmer effects.
-- **Premium Typography**: High-contrast, wide-tracked headings for a bold, authoritative feel.
-- **Glow & Ambient Light**: Custom CSS utility classes for subtle, sophisticated lighting effects.
+## Features
 
-## 📖 The Vision
+- **Minimalist Aesthetic:** Styled with a warm cream and accessible sky blue palette (`#FAF8F5`, `#0284C7`, `#38BDF8`).
+- **Live YouTube Auto-Sync:** Video catalog under Messages automatically checks and syncs the newest uploads directly from the [@CHTMIbadanHQ](https://www.youtube.com/@CHTMIbadanHQ) YouTube channel with intelligent liturgical categorization (Sunday Services, Prevailing Prayer, Sermons & Teachings, Conferences & Conventions).
+- **Comprehensive Church Directory:** Complete information on church leadership, departments and ministries, annual liturgical calendar, weekly schedule, prayer requests, online giving, and visit planning.
+- **High-Performance & Accessible:** Vanilla web stack with zero frontend build dependencies, high-contrast accessible typography, semantic HTML5, and responsive navigation.
+- **Embedded Media Lightbox:** Built-in modal video player for exploring sermons on-demand without leaving the site.
 
-> *"To rescue men from darkness to light; to disciple and train men until they discover their ministries; raising men as men of dignity and honor; to prepare men for the coming of the lord through life of purity, power and praise."*
-> — **Isaiah 49:1-26**
+---
 
-## ✨ Key Features
+## Weekly & Monthly Schedule
 
-- **Dynamic YouTube Integration**: Automatically fetches and displays the latest sermon messages using the YouTube Data API.
-- **Comprehensive Ministries Grid**: Explore the various arms of our ministry through a clean, modern interface.
-- **Plan A Visit**: Streamlined information for service times and location.
-- **Responsive & High Performance**: Optimized for all devices using Next.js 16 features.
+- **Sundays:** Sunday Service — 8:00 AM to 12:00 PM
+- **Mondays:** Evening Prayers — 5:30 PM to 7:00 PM
+- **Wednesdays:** Bible Study — 6:30 PM
+- **First Saturday of Every Month:** Transformation Hour (Empowerment Program)
+- **Second Week of Every Month:** Women Online Prayer
+- **Last Saturday of Every Month:** General Online Prayers
 
-## 🛠️ Technical Stack
+---
 
-- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Components**: [Radix UI](https://www.radix-ui.com/)
-- **API**: YouTube Data API v3
+## Project Structure
 
-## 🚀 Getting Started
+```text
+├── index.html            # Homepage (Hero cinematic video, weekly gatherings, gateways)
+├── about.html            # About the church, statement of faith & leadership
+├── ministries.html       # Ministries & fellowship departments
+├── events.html           # Full annual events calendar
+├── messages.html         # Filterable sermons archive & YouTube live sync
+├── give.html             # Online giving, tithes & offerings banking details
+├── visit.html            # Location details, map & visitor planning guide
+├── prayer.html           # Prayer request submission & counseling info
+├── contact.html          # Contact form, direct phone numbers & office hours
+├── server.js             # Node.js static file server & YouTube RSS Sync API
+├── css/
+│   └── styles.css        # Minimalist cream & sky blue stylesheet
+└── js/
+    ├── main.js           # Core site navigation, mobile drawers & video controls
+    ├── video-gallery.js  # Gallery filtering, search, modal player & YouTube sync
+    └── videos-data.js    # Curated offline/fallback message archive
+```
+
+---
+
+## Getting Started
 
 ### Prerequisites
 
-- Node.js 20+ 
-- npm / pnpm / yarn
+- [Node.js](https://nodejs.org/) (v16 or higher)
 
-### Installation
+### Run Locally
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/EriMorak7/church-website.git
+   cd church-website
    ```
 
-2. Install dependencies:
+2. Start the local server:
    ```bash
-   npm install
+   node server.js
    ```
 
-3. Setup environment variables:
-   Create a `.env.local` file in the root directory:
-   ```env
-   YOUTUBE_API_KEY=your_api_key_here
-   YOUTUBE_CHANNEL_ID=your_channel_id_here
+3. Open your browser and navigate to:
+   ```text
+   http://localhost:8080/
    ```
-
-4. Run the development server:
-   ```bash
-   npm run dev
-   ```
-
-Open [http://localhost:3000](http://localhost:3000) to see the result.
-
-## 📖 Deployment
-
-The project is optimized for deployment on the [Vercel Platform](https://vercel.com/new).
 
 ---
 
-Developed with ❤️ for **Christ Heritage Tabernacle Ministries**.
+## Location & Contact
+
+- **Address:** Christ Heritage Bus-Stop, Along Eleyele–Polytechnic Express Road, Eleyele, Ibadan, Oyo State, Nigeria
+- **Phone:** +234 803 497 9216 / +234 805 218 1510
+- **Email:** christ.heritage@yahoo.com
+- **YouTube:** [@CHTMIbadanHQ](https://www.youtube.com/@CHTMIbadanHQ)
+- **Facebook:** [Christ Heritage Ministries](https://www.facebook.com/ChristHeritageMinistries/)

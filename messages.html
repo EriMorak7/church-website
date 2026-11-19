@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Messages &amp; Sermons – Christ Heritage Tabernacle Ministries</title>
+  <meta name="description" content="Explore sermons, teachings, and spiritual messages from Christ Heritage Tabernacle Ministries." />
+  <link rel="icon" href="logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;800&family=Playfair+Display:ital,wght@1,400&display=swap"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="subpage">
+
+  <!-- Header -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link" aria-label="Christ Heritage Tabernacle Ministries logo">
+        <img src="logo-white.png" alt="Christ Heritage Tabernacle Ministries logo" class="logo-white" width="220" height="72" />
+        <img src="logo.jpg" alt="" aria-hidden="true" class="logo-color" width="220" height="72" />
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="messages.html" style="color: var(--color-gold);">Messages</a></li>
+          <li><a href="give.html">Give</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="prayer.html">Prayer</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mobile-actions">
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-menu-overlay" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="events.html">Events &amp; Calendar</a>
+    <a href="messages.html" style="color: var(--color-gold);">Messages</a>
+    <a href="give.html">Give Online</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="prayer.html">Prayer Requests</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <!-- Subpage Hero Banner -->
+  <section class="subpage-hero">
+    <div class="subpage-hero-inner">
+      <span class="subpage-badge">Biblical Teaching</span>
+      <h1 class="subpage-title">Messages &amp; Sermons</h1>
+      <p class="subpage-subtitle">
+        Be inspired, challenged, and rooted in God's Word through our weekly teachings and series archives.
+      </p>
+    </div>
+  </section>
+
+  <!-- Subpage Content -->
+  <main class="subpage-main">
+    <div class="subpage-content-box">
+      <!-- YouTube Channel Live Auto-Sync Status Bar -->
+      <div class="youtube-sync-bar" id="youtube-sync-bar">
+        <div class="sync-bar-left">
+          <span class="sync-pulse-indicator" id="sync-pulse" aria-hidden="true"></span>
+          <div class="sync-bar-text">
+            <div class="sync-status-headline">
+              <strong>Live YouTube Stream &amp; Video Catalog</strong>
+              <span class="channel-pill">@CHTMIbadanHQ</span>
+            </div>
+            <span class="sync-last-time" id="sync-status-text">Connecting to YouTube channel...</span>
+          </div>
+        </div>
+        <div class="sync-bar-right">
+          <button type="button" class="btn-sync-refresh" id="btn-sync-refresh" aria-label="Refresh YouTube video feed" title="Check for newly uploaded videos">
+            <svg class="sync-icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+            </svg>
+            <span id="btn-sync-label">Sync Now</span>
+          </button>
+          <a href="https://www.youtube.com/@CHTMIbadanHQ" target="_blank" rel="noopener noreferrer" class="btn-channel-link">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+            Visit Channel
+          </a>
+        </div>
+      </div>
+
+      <!-- Messages Search & Filtering Controls -->
+      <div class="messages-controls">
+        <div class="messages-search-bar">
+          <svg class="search-icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+          </svg>
+          <input
+            type="search"
+            class="messages-search-input"
+            id="messages-search-input"
+            placeholder="Search messages by title, topic, or scripture..."
+            aria-label="Search messages"
+          />
+        </div>
+
+        <div class="messages-filter-row">
+          <div class="filter-chips" role="tablist" aria-label="Message categories">
+            <button type="button" class="filter-chip active" data-category="all">
+              All Videos <span class="chip-count"></span>
+            </button>
+            <button type="button" class="filter-chip" data-category="Sunday Services">
+              Sunday Services <span class="chip-count"></span>
+            </button>
+            <button type="button" class="filter-chip" data-category="Prevailing Prayer">
+              Prevailing Prayer <span class="chip-count"></span>
+            </button>
+            <button type="button" class="filter-chip" data-category="Sermons &amp; Teachings">
+              Sermons &amp; Teachings <span class="chip-count"></span>
+            </button>
+            <button type="button" class="filter-chip" data-category="Conferences &amp; Conventions">
+              Conferences &amp; Conventions <span class="chip-count"></span>
+            </button>
+          </div>
+
+          <div class="sort-and-count">
+            <span id="messages-count-display">Loading messages...</span>
+            <select class="sort-select" id="messages-sort-select" aria-label="Sort videos">
+              <option value="newest">Newest First</option>
+              <option value="longest">Longest Service</option>
+              <option value="most-viewed">Most Viewed</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Cards Grid -->
+      <div class="videos-grid" id="messages-video-grid">
+        <!-- Dynamically rendered by js/video-gallery.js from window.CHURCH_VIDEOS -->
+      </div>
+
+      <!-- No Results State -->
+      <div class="no-results-box" id="no-results-box" style="display: none;">
+        <h4>No messages match your search</h4>
+        <p>Try searching with different keywords or clear your category filters.</p>
+        <button type="button" class="btn-load-more" id="reset-search-btn" style="padding: 0.6rem 1.5rem; font-size: 0.875rem;">
+          Reset Filters
+        </button>
+      </div>
+
+      <!-- Load More Pagination -->
+      <div class="load-more-section">
+        <button type="button" class="btn-load-more" id="load-more-btn">
+          Load More Messages
+        </button>
+      </div>
+
+      <!-- YouTube Channel Callout Banner -->
+      <div class="channel-callout-card">
+        <div class="channel-callout-info">
+          <h3>Never Miss a Message</h3>
+          <p>
+            Subscribe to Christ Heritage Tabernacle Ministries (@CHTMIbadanHQ) on YouTube to receive notifications for our weekly Sunday services, prayer vigils, and conference broadcasts.
+          </p>
+        </div>
+        <div class="youtube-buttons-group">
+          <a
+            href="https://www.youtube.com/@CHTMIbadanHQ?sub_confirmation=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-youtube-watch"
+          >
+            <svg viewBox="0 0 24 24"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77 1.56.42 7.81.42 7.81.42s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77.42-1.56.42-4.81.42-4.81s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"/></svg>
+            Subscribe on YouTube
+          </a>
+        </div>
+      </div>
+
+      <a href="index.html" class="btn-back-home">&larr; Back to Homepage</a>
+    </div>
+  </main>
+
+  <!-- Video Modal Lightbox -->
+  <div class="video-modal-overlay" id="video-modal-overlay" role="dialog" aria-modal="true" aria-label="Video Player">
+    <div class="video-modal-container">
+      <button type="button" class="video-modal-close-btn" id="video-modal-close" aria-label="Close video player">
+        <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+      <div class="video-modal-frame-wrap">
+        <iframe
+          id="video-modal-iframe"
+          src=""
+          title="Video Player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="video-modal-footer">
+        <div>
+          <h3 class="modal-video-title" id="modal-video-title">Video Title</h3>
+          <div class="modal-video-meta" id="modal-video-meta"></div>
+        </div>
+        <a id="modal-yt-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-youtube-watch">
+          <svg viewBox="0 0 24 24"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77 1.56.42 7.81.42 7.81.42s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77.42-1.56.42-4.81.42-4.81s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"/></svg>
+          Watch on YouTube
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Christ Heritage Tabernacle Ministries</h3>
+        <p>A church committed to worship, biblical truth, and spreading the transformative love of Christ across Ibadan and the nations.</p>
+        <p style="color: var(--color-gold); font-weight: 500;">Your family in faith and grace.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="ministries.html">Ministries</a>
+          <a href="events.html">Yearly Calendar</a>
+          <a href="messages.html">Sermons &amp; Media</a>
+          <a href="give.html">Give Online</a>
+          <a href="visit.html">Plan Your Visit</a>
+          <a href="prayer.html">Prayer Requests</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Service Times</h4>
+        <div class="footer-service-times">
+          <p>Sundays</p>
+          <strong>Sunday Service: 8:00 AM to 12:00pm</strong>
+          <p style="margin-top: 0.75rem;">Mondays</p>
+          <strong>Evening Prayers: 5:30pm – 7:00pm</strong>
+          <p style="margin-top: 0.75rem;">Midweek</p>
+          <strong>Bible Study: Wed 6:30 PM</strong>
+          <p style="margin-top: 0.75rem;">Monthly Empowerment</p>
+          <strong>Transformation Hour: 1st Saturday</strong>
+          <p style="margin-top: 0.75rem;">Online Prayers</p>
+          <strong>Last Saturday of Every Month</strong>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Connect &amp; Visit</h4>
+        <div class="footer-links">
+          <p style="font-size: 0.8125rem; color: #475569; line-height: 1.45; margin-bottom: 0.5rem;">
+            Christ Heritage Bus-Stop, Along Eleyele–Polytechnic Express Road, Eleyele, Ibadan, Oyo State, Nigeria
+          </p>
+          <a href="tel:+2348034979216">+234 803 497 9216</a>
+          <a href="tel:+2348052181510">+234 805 218 1510</a>
+          <a href="mailto:christ.heritage@yahoo.com">christ.heritage@yahoo.com</a>
+          <div style="display: flex; gap: 0.85rem; margin-top: 0.5rem;">
+            <a href="https://www.youtube.com/@CHTMIbadanHQ" target="_blank" rel="noopener" style="color: var(--color-gold);">YouTube</a>
+            <a href="https://www.facebook.com/ChristHeritageMinistries/" target="_blank" rel="noopener" style="color: var(--color-gold);">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Christ Heritage Tabernacle Ministries. All rights reserved.</p>
+      <p>Built with plain HTML5, CSS3, &amp; vanilla JS.</p>
+    </div>
+  </footer>
+
+  <script src="js/videos-data.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/video-gallery.js" defer></script>
+</body>
+</html>

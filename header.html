@@ -1,0 +1,80 @@
+<!-- ==========================================================================
+     HEADER PARTIAL – header.html
+     Christ Heritage Tabernacle Ministries
+     ==========================================================================
+     USAGE: Include this block inside <body> at the top.
+     LOGO FILES:
+       - logo-white.png   → white version, shown over video (transparent header)
+       - logo.jpg          → full-color badge, shown on solid (scrolled) header
+     Both are stacked by CSS; the crossfade is driven by the "scrolled" class.
+     ========================================================================== -->
+
+<!-- Skip-to-content link for accessibility -->
+<a href="#hero" class="skip-link">Skip to main content</a>
+
+<header class="site-header" id="site-header" role="banner">
+  <div class="header-inner">
+
+    <!-- Logo — both versions stacked, crossfade via CSS -->
+    <a href="index.html" class="logo-link" aria-label="Christ Heritage Tabernacle Ministries – Home">
+      <img
+        src="logo-white.png"
+        alt="Christ Heritage Tabernacle Ministries logo"
+        class="logo-white"
+        width="220"
+        height="72"
+      />
+      <img
+        src="logo.jpg"
+        alt=""
+        aria-hidden="true"
+        class="logo-color"
+        width="220"
+        height="72"
+      />
+    </a>
+
+    <!-- Desktop Navigation (leads to dedicated pages) -->
+    <nav class="main-nav" aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="ministries.html">Ministries</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="messages.html">Messages</a></li>
+        <li><a href="give.html">Give</a></li>
+        <li><a href="visit.html">Visit</a></li>
+        <li><a href="prayer.html">Prayer</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="mobile-actions">
+        <!-- Hamburger toggle (mobile only) -->
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+  </div>
+</header>
+
+<!-- Full-screen mobile overlay menu (leads to dedicated pages) -->
+<div class="mobile-menu-overlay" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="ministries.html">Ministries</a>
+  <a href="events.html">Events &amp; Calendar</a>
+  <a href="messages.html">Messages</a>
+  <a href="give.html">Give Online</a>
+  <a href="visit.html">Plan Your Visit</a>
+  <a href="prayer.html">Prayer Requests</a>
+  <a href="contact.html">Contact Us</a>
+</div>

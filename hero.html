@@ -1,0 +1,78 @@
+<!-- ==========================================================================
+     HERO PARTIAL – hero.html
+     Christ Heritage Tabernacle Ministries
+     ==========================================================================
+     USAGE: Include this block directly after the header partial.
+     VIDEO: High-quality background video loop, compressed & optimized.
+     POSTER: A representative still frame shown while video loads.
+     ========================================================================== -->
+
+<section class="hero" id="hero" aria-label="Welcome hero">
+
+  <!-- Background video
+       autoplay, muted, loop, playsinline are required for autoplay on all browsers.
+       poster= shows while the video buffers or on slow connections.
+  -->
+  <video
+    id="hero-video"
+    class="hero-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    poster="hero-poster.jpg"
+    preload="auto"
+    aria-hidden="true"
+  >
+    <!-- VIDEO SOURCE — edit the src to change the background clip -->
+    <source src="01_congregation-wide.mp4" type="video/mp4" />
+    Your browser does not support HTML5 video.
+  </video>
+
+  <!-- Dark gradient overlay (40-55% opacity, darker toward bottom) -->
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <!-- Hero Content — all text is easy to edit -->
+  <div class="hero-content">
+    <span class="hero-badge">✦ Welcome Home ✦</span>
+
+    <!-- Welcome Headline -->
+    <h1 class="hero-headline">Welcome to Church!</h1>
+
+    <!-- Subline -->
+    <p class="hero-subline">
+      Christ Heritage Tabernacle Ministries. Your family in faith.
+    </p>
+
+    <!-- CTA Buttons leading to other pages -->
+    <div class="hero-buttons">
+      <a href="visit.html" class="btn-primary">Plan Your Visit</a>
+      <a href="messages.html" class="btn-outline">Sermons &amp; Media</a>
+    </div>
+
+    <!-- Service Times -->
+    <p class="hero-service-times">
+      Sundays: 8:00 AM to 12:00pm &bull; Mon Prayers: 5:30pm &bull; Wed Bible Study: 6:30 PM &bull; 1st Sat Transformation Hour
+    </p>
+
+  </div>
+
+  <!-- Video pause/play toggle for accessibility -->
+  <button
+    class="video-toggle"
+    id="video-toggle"
+    aria-label="Pause background video"
+    type="button"
+  >
+    <!-- Pause icon -->
+    <svg class="icon-pause" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="6" y="4" width="4" height="16" rx="1" />
+      <rect x="14" y="4" width="4" height="16" rx="1" />
+    </svg>
+    <!-- Play icon -->
+    <svg class="icon-play" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <polygon points="6,4 20,12 6,20" />
+    </svg>
+  </button>
+
+</section>

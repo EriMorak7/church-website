@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- =====================================================================
+       SEO BASICS
+       ===================================================================== -->
+  <title>Welcome Home – Christ Heritage Tabernacle Ministries</title>
+  <meta name="description" content="Welcome to Christ Heritage Tabernacle Ministries — a warm, vibrant family of faith in Christ. Join us in person or online this Sunday." />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Welcome Home – Christ Heritage Tabernacle Ministries" />
+  <meta property="og:description" content="Welcome to Christ Heritage Tabernacle Ministries — a warm, vibrant family of faith in Christ. Join us in person or online this Sunday." />
+  <meta property="og:image"       content="hero-poster.jpg" />
+  <meta property="og:url"         content="" />
+  <meta property="og:site_name"   content="Christ Heritage Tabernacle Ministries" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"  content="summary_large_image" />
+  <meta name="twitter:title" content="Welcome Home – Christ Heritage Tabernacle Ministries" />
+  <meta name="twitter:image" content="hero-poster.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="logo.jpg" type="image/jpeg" />
+
+  <!-- =====================================================================
+       FONTS – Google Fonts with preconnect hints and display=swap
+       Weights: Montserrat (600, 800), Inter (400, 500), Playfair Display Italic (400)
+       ===================================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;800&family=Playfair+Display:ital,wght@1,400&display=swap"
+  />
+
+  <!-- Preload logos for smooth crossfade -->
+  <link rel="preload" as="image" href="logo-white.png" />
+  <link rel="preload" as="image" href="logo.jpg" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- Skip-to-content accessibility link -->
+  <a href="#hero" class="skip-link">Skip to main content</a>
+
+  <!-- =======================================================================
+       HEADER SECTION
+       Transparent over video, transitions to solid on scroll (80px threshold).
+       ======================================================================= -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+
+      <!-- Logo — White & Color versions stacked for 0-flicker crossfade -->
+      <a href="index.html" class="logo-link" aria-label="Christ Heritage Tabernacle Ministries logo">
+        <img
+          src="logo-white.png"
+          alt="Christ Heritage Tabernacle Ministries logo"
+          class="logo-white"
+          width="220"
+          height="72"
+        />
+        <img
+          src="logo.jpg"
+          alt=""
+          aria-hidden="true"
+          class="logo-color"
+          width="220"
+          height="72"
+        />
+      </a>
+
+      <!-- Desktop Navigation — links directly to dedicated pages -->
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="messages.html">Messages</a></li>
+          <li><a href="give.html">Give</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="prayer.html">Prayer</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="mobile-actions">
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Overlay Navigation -->
+  <div class="mobile-menu-overlay" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="ministries.html">Ministries</a>
+    <a href="events.html">Events &amp; Calendar</a>
+    <a href="messages.html">Messages</a>
+    <a href="give.html">Give Online</a>
+    <a href="visit.html">Plan Your Visit</a>
+    <a href="prayer.html">Prayer Requests</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+
+  <!-- =======================================================================
+       HERO SECTION
+       Full-viewport cinematic background video with delayed text sequence.
+       ======================================================================= -->
+  <section class="hero" id="hero" aria-label="Welcome hero">
+
+    <!-- High-bitrate crisp background video -->
+    <video
+      id="hero-video"
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="hero-poster.jpg"
+      preload="auto"
+      aria-hidden="true"
+    >
+      <source src="01_congregation-wide.mp4" type="video/mp4" />
+      Your browser does not support HTML5 video.
+    </video>
+
+    <!-- Dark gradient overlay for WCAG AA text contrast -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <span class="hero-badge">✦ Welcome Home ✦</span>
+      <h1 class="hero-headline">Welcome to Christ Heritage Tabernacle Ministries</h1>
+      <p class="hero-subline">Your family in faith and grace.</p>
+      <div class="hero-buttons">
+        <a href="visit.html" class="btn-primary">Plan Your Visit</a>
+        <a href="messages.html" class="btn-outline">Sermons &amp; Media</a>
+      </div>
+      <p class="hero-service-times"></p>
+    </div>
+
+    <!-- Scroll Cue -->
+    <a href="#gatherings" class="scroll-cue" aria-label="Scroll down to explore">
+      <span>Scroll to explore</span>
+      <svg class="scroll-cue-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 10l5 5 5-5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+  </section>
+
+
+  <!-- =======================================================================
+       WEEKLY GATHERINGS SECTION ("When & Where We Meet")
+       ======================================================================= -->
+  <section class="gatherings-section" id="gatherings" aria-label="Service Gatherings">
+    <div class="gatherings-inner">
+      <div class="gateway-header">
+        <span class="gateway-subtitle">Join Us This Week</span>
+        <h2 class="gateway-title">Worship &amp; Fellowship Gatherings</h2>
+      </div>
+
+      <div class="gatherings-grid">
+        <!-- Sunday Service Card -->
+        <div class="gathering-card">
+          <div>
+            <span class="gathering-badge">Sunday Worship</span>
+            <h3 class="gathering-title">Sunday Service</h3>
+            <div class="gathering-time-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
+              <span>8:00 AM to 12:00pm</span>
+            </div>
+            <p class="gathering-desc">
+              Experience passionate worship, heartfelt communion, and life-changing biblical preaching for the entire family. Heritage Kids services run concurrently.
+            </p>
+          </div>
+          <div class="gathering-actions">
+            <a href="visit.html" class="btn-primary">Plan Visit</a>
+            <a href="messages.html" class="btn-outline">Watch Sermons</a>
+          </div>
+        </div>
+
+        <!-- Midweek Service Card -->
+        <div class="gathering-card">
+          <div>
+            <span class="gathering-badge secondary">Midweek Growth</span>
+            <h3 class="gathering-title">Wednesday Bible Study</h3>
+            <div class="gathering-time-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
+              <span>Wednesdays at 6:30 PM</span>
+            </div>
+            <p class="gathering-desc">
+              Dive deep into the scriptures, grow in biblical wisdom, and be spiritually equipped through systematic expository Bible study in God's presence.
+            </p>
+          </div>
+          <div class="gathering-actions">
+            <a href="messages.html" class="btn-primary">Bible Teachings</a>
+            <a href="visit.html" class="btn-outline">Plan Midweek Visit</a>
+          </div>
+        </div>
+
+        <!-- Monday Evening Prayers Card -->
+        <div class="gathering-card">
+          <div>
+            <span class="gathering-badge secondary">Weekly Intercession</span>
+            <h3 class="gathering-title">Monday Evening Prayers</h3>
+            <div class="gathering-time-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
+              <span>Mondays from 5:30pm to 7:00pm</span>
+            </div>
+            <p class="gathering-desc">
+              Start your week rooted in divine power. An anointed season of fervent prevailing prayer, intercession, and prophetic blessings for families and the week ahead.
+            </p>
+          </div>
+          <div class="gathering-actions">
+            <a href="prayer.html" class="btn-primary">Join in Prayer</a>
+            <a href="visit.html" class="btn-outline">Plan Your Visit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================================
+       HOMEPAGE GATEWAY / PATHWAYS SECTION
+       ======================================================================= -->
+  <section class="homepage-gateway" id="welcome-gateway" aria-label="Explore Our Church">
+    <div class="gateway-inner">
+
+      <!-- Scripture Highlight -->
+      <div class="scripture-box">
+        <blockquote class="scripture-quote">
+          Come unto me, all ye that labour and are heavy laden, and I will give you rest.
+        </blockquote>
+        <cite class="scripture-ref">Matthew 11:28</cite>
+      </div>
+
+      <!-- Section Header -->
+      <div class="gateway-header">
+        <span class="gateway-subtitle">Explore Our Community</span>
+        <h2 class="gateway-title">Everything You Need to Connect</h2>
+      </div>
+
+      <!-- Gateway Cards Grid -->
+      <div class="gateway-grid">
+
+        <!-- Plan Your Visit -->
+        <a href="visit.html" class="gateway-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <span class="card-tag">First Time Here?</span>
+          <h3 class="card-title">Plan Your Visit</h3>
+          <p class="card-text">What to expect on Sundays, where to park, childcare check-in, and a warm welcome waiting for you.</p>
+          <span class="card-cta">Plan Your Sunday <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Ministries & Departments -->
+        <a href="ministries.html" class="gateway-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <span class="card-tag">Community &amp; Service</span>
+          <h3 class="card-title">Ministries &amp; Departments</h3>
+          <p class="card-text">Find your place in Heritage Kids, NextGen Youth, Men of Valor, Women of Grace, Worship Choir, and Media.</p>
+          <span class="card-cta">View Departments <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Events & Calendar -->
+        <a href="events.html" class="gateway-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+          </div>
+          <span class="card-tag">What's Happening</span>
+          <h3 class="card-title">Yearly Calendar &amp; Events</h3>
+          <p class="card-text">Stay up-to-date with conferences, revivals, communion nights, youth camps, and outreach programs.</p>
+          <span class="card-cta">Explore Calendar <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Sermons & Messages -->
+        <a href="messages.html" class="gateway-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 12.5v-9l6 4.5-6 4.5z"/></svg>
+          </div>
+          <span class="card-tag">Biblical Teaching</span>
+          <h3 class="card-title">Sermons &amp; Media</h3>
+          <p class="card-text">Filterable archive of Sunday messages, teaching series, and prevailing prayer sessions available on demand.</p>
+          <span class="card-cta">Watch Messages <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Online Giving -->
+        <a href="give.html" class="gateway-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </div>
+          <span class="card-tag">Generosity</span>
+          <h3 class="card-title">Giving &amp; Generosity</h3>
+          <p class="card-text">Support the vision and outreach of God's work. Safe and secure online giving for tithes and offerings.</p>
+          <span class="card-cta">Give Online <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <!-- Prayer & Pastoral Care -->
+        <a href="prayer.html" class="gateway-card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2v2.1c3.4.7 6 3.7 6 7.4v4l2 2v1H2v-1l2-2v-4c0-3.7 2.6-6.7 6-7.4V4c0-1.1.9-2 2-2zm0 20c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2z"/></svg>
+          </div>
+          <span class="card-tag">We Are Here For You</span>
+          <h3 class="card-title">Prayer &amp; Pastoral Care</h3>
+          <p class="card-text">Submit a confidential prayer request and let our pastoral team and intercessors stand with you in faith.</p>
+          <span class="card-cta">Request Prayer <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================================
+       PASTOR'S WELCOME / VISION SECTION
+       ======================================================================= -->
+  <!-- =======================================================================
+       PASTOR'S WELCOME / VISION SECTION
+       ======================================================================= -->
+  <section class="pastor-welcome-section" aria-label="Welcome from the Pastors">
+    <div class="pastor-welcome-inner">
+      <div class="pastor-photo-wrap">
+        <img src="pastor_1.jpg" alt="Rev. James Morakinyo preaching at Christ Heritage Tabernacle Ministries" loading="lazy" />
+        <div class="pastor-photo-overlay">
+          <span>Rev. James Morakinyo &bull; Senior / General Pastor</span>
+        </div>
+      </div>
+
+      <div class="pastor-text-wrap">
+        <span class="subpage-badge">Our Heart For You</span>
+        <h2>A Place Where Faith, Family &amp; Purpose Come Alive</h2>
+        <p>
+          Welcome to Christ Heritage Tabernacle Ministries. We believe church is not just a building or an event on Sunday — it is a loving, Christ-centered family where every soul is valued, every prayer is heard, and God's power is experienced.
+        </p>
+        <p>
+          Under the pastoral leadership of Rev. James Morakinyo and Pastor (Mrs.) Adesola Morakinyo, our mission is to disciple believers, raise spirit-filled worshipers, and impact our city and generation for Jesus Christ. Come as you are and grow in grace with us.
+        </p>
+        <div class="pastor-signature">
+          — Rev. James &amp; Pastor (Mrs.) Adesola Morakinyo
+        </div>
+        <div class="pastor-actions">
+          <a href="about.html" class="btn-primary">Our Story &amp; Beliefs</a>
+          <a href="visit.html" class="btn-outline">Plan Your Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================================
+       QUICK PRAYER REQUEST CARD
+       ======================================================================= -->
+  <section class="home-prayer-section" id="home-prayer" aria-label="Submit Prayer Request">
+    <div class="gatherings-inner">
+      <div class="church-form-card">
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <span class="gateway-subtitle">Need God to Move?</span>
+          <h2 class="gateway-title" style="font-size: clamp(1.75rem, 3vw, 2.25rem); margin-bottom: 0.75rem;">Send Us a Prayer Request</h2>
+          <p style="color: #475569; font-size: 0.9375rem; max-width: 540px; margin: 0 auto;">
+            Our dedicated prayer intercessors lift every request before God. All prayer points are treated with strict confidentiality.
+          </p>
+        </div>
+
+        <div id="home-prayer-alert" class="form-success-alert">
+          ✓ Your prayer request has been received. Our pastoral prayer team is lifting you up before God.
+        </div>
+
+        <form id="home-prayer-form" onsubmit="event.preventDefault(); document.getElementById('home-prayer-alert').style.display='block'; this.reset();">
+          <div class="church-form-grid">
+            <div class="form-group">
+              <label class="form-label" for="home-prayer-name">Your Name</label>
+              <input type="text" id="home-prayer-name" class="form-input" placeholder="e.g. Brother John" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="home-prayer-email">Email or Phone (Optional)</label>
+              <input type="text" id="home-prayer-email" class="form-input" placeholder="For pastoral follow-up" />
+            </div>
+            <div class="form-group full-width">
+              <label class="form-label" for="home-prayer-request">How can we pray for you?</label>
+              <textarea id="home-prayer-request" class="form-textarea" placeholder="Share your healing, breakthrough, family, or spiritual request..." required></textarea>
+            </div>
+            <div class="form-group full-width">
+              <div class="form-checkbox-row">
+                <input type="checkbox" id="home-prayer-private" />
+                <label for="home-prayer-private">Keep strictly confidential (Pastor only)</label>
+              </div>
+            </div>
+            <div class="form-group full-width" style="margin-top: 1rem; text-align: center;">
+              <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Submit Prayer Request</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================================
+       SITE FOOTER
+       ======================================================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Christ Heritage Tabernacle Ministries</h3>
+        <p>A church committed to worship, community, and spreading the transformative love of Christ.</p>
+        <p style="color: var(--color-gold); font-weight: 500;">Your family in faith and grace.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="ministries.html">Ministries</a>
+          <a href="events.html">Yearly Calendar</a>
+          <a href="messages.html">Sermons &amp; Media</a>
+          <a href="give.html">Give Online</a>
+          <a href="visit.html">Plan Your Visit</a>
+          <a href="prayer.html">Prayer Requests</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Service Times</h4>
+        <div class="footer-service-times">
+          <p>Sundays</p>
+          <strong>Sunday Service: 8:00 AM to 12:00pm</strong>
+          <p style="margin-top: 0.75rem;">Mondays</p>
+          <strong>Evening Prayers: 5:30pm – 7:00pm</strong>
+          <p style="margin-top: 0.75rem;">Midweek</p>
+          <strong>Bible Study: Wed 6:30 PM</strong>
+          <p style="margin-top: 0.75rem;">Monthly Empowerment</p>
+          <strong>Transformation Hour: 1st Saturday</strong>
+          <p style="margin-top: 0.75rem;">Online Prayers</p>
+          <strong>Last Saturday of Every Month</strong>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Connect &amp; Visit</h4>
+        <div class="footer-links">
+          <p style="font-size: 0.8125rem; color: #475569; line-height: 1.45; margin-bottom: 0.5rem;">
+            Christ Heritage Bus-Stop, Along Eleyele–Polytechnic Express Road, Eleyele, Ibadan, Oyo State, Nigeria
+          </p>
+          <a href="tel:+2348034979216">+234 803 497 9216</a>
+          <a href="tel:+2348052181510">+234 805 218 1510</a>
+          <a href="mailto:christ.heritage@yahoo.com">christ.heritage@yahoo.com</a>
+          <div style="display: flex; gap: 0.85rem; margin-top: 0.5rem;">
+            <a href="https://www.youtube.com/@CHTMIbadanHQ" target="_blank" rel="noopener" style="color: var(--color-gold);">YouTube</a>
+            <a href="https://www.facebook.com/ChristHeritageMinistries/" target="_blank" rel="noopener" style="color: var(--color-gold);">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Christ Heritage Tabernacle Ministries. All rights reserved.</p>
+      <p>Built with plain HTML5, CSS3, &amp; vanilla JS.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>

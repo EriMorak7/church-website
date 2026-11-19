@@ -1,0 +1,537 @@
+/* ==========================================================================
+   Christ Heritage Tabernacle Ministries – Curated Channel Videos
+   Minimalist & Clean Monochromatic Catalog
+   Channel: https://youtube.com/@chtmibadanhq
+   Total Videos: 48
+   ========================================================================== */
+
+window.CHURCH_VIDEOS = [
+  {
+    "id": "M5GZL3WZF6Y",
+    "title": "Prevailing Prayer: Destiny Recovery (Part 4)",
+    "duration": "1:00:36",
+    "views": "8 views",
+    "published": "1 day ago",
+    "category": "Prevailing Prayer",
+    "description": "Fervent corporate prayer service focusing on destiny recovery, breaking limitations, and spiritual breakthrough.",
+    "thumbnail": "https://i.ytimg.com/vi/M5GZL3WZF6Y/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=M5GZL3WZF6Y"
+  },
+  {
+    "id": "_GdTWNTEBPU",
+    "title": "Prevailing Prayer: Destiny Recovery (Part 3)",
+    "duration": "1:12:11",
+    "views": "49 views",
+    "published": "2 weeks ago",
+    "category": "Prevailing Prayer",
+    "description": "Fervent intercessory prayer and spiritual warfare for total recovery of God's covenant purpose.",
+    "thumbnail": "https://i.ytimg.com/vi/_GdTWNTEBPU/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=_GdTWNTEBPU"
+  },
+  {
+    "id": "WHEmvLQIEVI",
+    "title": "Prevailing Prayer: Total Restoration of Destiny (Part 2)",
+    "duration": "53:02",
+    "views": "97 views",
+    "published": "2 weeks ago",
+    "category": "Prevailing Prayer",
+    "description": "Powerful prayer session for divine restoration, healing, and open doors.",
+    "thumbnail": "https://i.ytimg.com/vi/WHEmvLQIEVI/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=WHEmvLQIEVI"
+  },
+  {
+    "id": "j3WkeHD9zb8",
+    "title": "Prevailing Prayer: Destiny Recovery (Part 1)",
+    "duration": "50:37",
+    "views": "64 views",
+    "published": "2 weeks ago",
+    "category": "Prevailing Prayer",
+    "description": "Foundational prayer meeting on spiritual alignment and destiny recovery.",
+    "thumbnail": "https://i.ytimg.com/vi/j3WkeHD9zb8/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=j3WkeHD9zb8"
+  },
+  {
+    "id": "GL70sseiWhU",
+    "title": "Keep My Fire Burning",
+    "duration": "24:11",
+    "views": "10 views",
+    "published": "2 months ago",
+    "category": "Sermons & Teachings",
+    "description": "A powerful message on sustaining personal revival, zeal for God, and consistency in the Holy Spirit.",
+    "thumbnail": "https://i.ytimg.com/vi/GL70sseiWhU/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=GL70sseiWhU"
+  },
+  {
+    "id": "glxSvJLP8e8",
+    "title": "Sunday Celebration Service - June 28, 2026",
+    "duration": "52:06",
+    "views": "6 views",
+    "published": "2 months ago",
+    "category": "Sunday Services",
+    "description": "End of month thanksgiving celebration service with anointed worship and Word.",
+    "thumbnail": "https://i.ytimg.com/vi/glxSvJLP8e8/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=glxSvJLP8e8"
+  },
+  {
+    "id": "zyoLYGNCfUU",
+    "title": "A New Beginning (Part 1)",
+    "duration": "35:04",
+    "views": "4 views",
+    "published": "2 months ago",
+    "category": "Sermons & Teachings",
+    "description": "Embracing God's grace for a fresh spiritual start and walking in divine purpose.",
+    "thumbnail": "https://i.ytimg.com/vi/zyoLYGNCfUU/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=zyoLYGNCfUU"
+  },
+  {
+    "id": "zZV6QFI3ZIk",
+    "title": "Grace for a New Beginning (Part 2)",
+    "duration": "58:04",
+    "views": "18 views",
+    "published": "2 months ago",
+    "category": "Sermons & Teachings",
+    "description": "Diving deeper into God's empowering grace for new seasons of life and ministry.",
+    "thumbnail": "https://i.ytimg.com/vi/zZV6QFI3ZIk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=zZV6QFI3ZIk"
+  },
+  {
+    "id": "H4WyO8RM_6w",
+    "title": "25th Anniversary: Thanksgiving Sunday Service",
+    "duration": "47:02",
+    "views": "21 views",
+    "published": "3 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Grand silver jubilee anniversary thanksgiving service celebrating 25 years of God's faithfulness.",
+    "thumbnail": "https://i.ytimg.com/vi/H4WyO8RM_6w/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=H4WyO8RM_6w"
+  },
+  {
+    "id": "3cB2iX4eG5I",
+    "title": "25th Anniversary: Day 3 Celebration",
+    "duration": "28:07",
+    "views": "6 views",
+    "published": "3 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Third day of the 25th church anniversary convention with apostolic ministration.",
+    "thumbnail": "https://i.ytimg.com/vi/3cB2iX4eG5I/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=3cB2iX4eG5I"
+  },
+  {
+    "id": "B2Ajmhlk5us",
+    "title": "25th Anniversary: Day 1 Opening Session",
+    "duration": "46:46",
+    "views": "68 views",
+    "published": "3 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Opening celebration marking the 25th anniversary of Christ Heritage Tabernacle Ministries.",
+    "thumbnail": "https://i.ytimg.com/vi/B2Ajmhlk5us/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=B2Ajmhlk5us"
+  },
+  {
+    "id": "EoqsVDav6xw",
+    "title": "First Sunday Celebration Service - May 2026",
+    "duration": "34:27",
+    "views": "42 views",
+    "published": "4 months ago",
+    "category": "Sunday Services",
+    "description": "First Sunday communion celebration service and prayer ministration.",
+    "thumbnail": "https://i.ytimg.com/vi/EoqsVDav6xw/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=EoqsVDav6xw"
+  },
+  {
+    "id": "qOCrDAvOQ98",
+    "title": "Power of Resurrection to Enter Your Rest",
+    "duration": "35:09",
+    "views": "8 views",
+    "published": "4 months ago",
+    "category": "Sermons & Teachings",
+    "description": "Understanding the victory of the resurrection and stepping into divine rest.",
+    "thumbnail": "https://i.ytimg.com/vi/qOCrDAvOQ98/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=qOCrDAvOQ98"
+  },
+  {
+    "id": "4XzI32FMBZU",
+    "title": "Exercising the Power of Resurrection - April 12, 2026",
+    "duration": "50:43",
+    "views": "16 views",
+    "published": "5 months ago",
+    "category": "Sermons & Teachings",
+    "description": "Living actively in the resurrection power of Jesus Christ every day.",
+    "thumbnail": "https://i.ytimg.com/vi/4XzI32FMBZU/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=4XzI32FMBZU"
+  },
+  {
+    "id": "jHlT-MjStvk",
+    "title": "Easter Sunday Celebration Service - April 5, 2026",
+    "duration": "1:04:14",
+    "views": "14 views",
+    "published": "5 months ago",
+    "category": "Sunday Services",
+    "description": "Easter celebration worship service honoring the risen Christ.",
+    "thumbnail": "https://i.ytimg.com/vi/jHlT-MjStvk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=jHlT-MjStvk"
+  },
+  {
+    "id": "hFLSKx2kzWE",
+    "title": "Sunday Worship Service - March 22, 2026",
+    "duration": "1:21:07",
+    "views": "68 views",
+    "published": "5 months ago",
+    "category": "Sunday Services",
+    "description": "Weekly worship, congregational praise, and pastoral message.",
+    "thumbnail": "https://i.ytimg.com/vi/hFLSKx2kzWE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=hFLSKx2kzWE"
+  },
+  {
+    "id": "3Hzs5M3WCCk",
+    "title": "The Psalmists: Worship & Praise Ministration",
+    "duration": "5:41",
+    "views": "245 views",
+    "published": "7 months ago",
+    "category": "Sermons & Teachings",
+    "description": "Special choral ministration by The Psalmists.",
+    "thumbnail": "https://i.ytimg.com/vi/3Hzs5M3WCCk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=3Hzs5M3WCCk"
+  },
+  {
+    "id": "Hzo4UBAqnHY",
+    "title": "Leadership Conference: Day 2 (Evening) - Apostle Sunday Popoola",
+    "duration": "1:12:52",
+    "views": "23 views",
+    "published": "7 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Apostle Sunday Popoola ministering on vision, discipleship, and spiritual authority.",
+    "thumbnail": "https://i.ytimg.com/vi/Hzo4UBAqnHY/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Hzo4UBAqnHY"
+  },
+  {
+    "id": "VQhG16Q9gMs",
+    "title": "Leadership Conference: Day 2 (Morning) - Pastor E.A. Odeyemi",
+    "duration": "43:50",
+    "views": "33 views",
+    "published": "7 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Pastor E.A. Odeyemi teaching on character, stewardship, and church leadership.",
+    "thumbnail": "https://i.ytimg.com/vi/VQhG16Q9gMs/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=VQhG16Q9gMs"
+  },
+  {
+    "id": "E440TCsCu14",
+    "title": "Leadership Conference: Day 1 (Evening) - Pastor E.A. Odeyemi",
+    "duration": "1:06:09",
+    "views": "10 views",
+    "published": "7 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Keynote evening address by Pastor E.A. Odeyemi.",
+    "thumbnail": "https://i.ytimg.com/vi/E440TCsCu14/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=E440TCsCu14"
+  },
+  {
+    "id": "agjID_HPSW0",
+    "title": "26th Discipleship & Leadership Conference: Day 1 (Morning)",
+    "duration": "2:04:35",
+    "views": "16 views",
+    "published": "7 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Morning opening session of the 26th annual leadership conference.",
+    "thumbnail": "https://i.ytimg.com/vi/agjID_HPSW0/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=agjID_HPSW0"
+  },
+  {
+    "id": "7ZrF2cPHNM8",
+    "title": "Last Sunday Celebration Service - November 2025",
+    "duration": "1:05:58",
+    "views": "27 views",
+    "published": "9 months ago",
+    "category": "Sunday Services",
+    "description": "End-of-month celebration and thanksgiving service.",
+    "thumbnail": "https://i.ytimg.com/vi/7ZrF2cPHNM8/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=7ZrF2cPHNM8"
+  },
+  {
+    "id": "qoUXszHBHlk",
+    "title": "Jehovah Convention: Thanksgiving Sunday Service",
+    "duration": "1:40:48",
+    "views": "15 views",
+    "published": "10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Grand finale thanksgiving service of the annual Jehovah Convention.",
+    "thumbnail": "https://i.ytimg.com/vi/qoUXszHBHlk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=qoUXszHBHlk"
+  },
+  {
+    "id": "G41AKlH4teQ",
+    "title": "Jehovah Convention: Day 4 (Evening Session)",
+    "duration": "1:26:11",
+    "views": "28 views",
+    "published": "10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Final evening impartation and prophetic blessing at the convention.",
+    "thumbnail": "https://i.ytimg.com/vi/G41AKlH4teQ/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=G41AKlH4teQ"
+  },
+  {
+    "id": "53B4NGprHnE",
+    "title": "Jehovah Convention: Day 4 (Morning Session)",
+    "duration": "1:01:43",
+    "views": "8 views",
+    "published": "10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Morning teaching, Bible exposition, and prayer session.",
+    "thumbnail": "https://i.ytimg.com/vi/53B4NGprHnE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=53B4NGprHnE"
+  },
+  {
+    "id": "SEjFxoRcclI",
+    "title": "Jehovah Convention: Day 3 Session",
+    "duration": "1:18:15",
+    "views": "9 views",
+    "published": "10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Revival, Word ministration, and praise on Day 3 of the convention.",
+    "thumbnail": "https://i.ytimg.com/vi/SEjFxoRcclI/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=SEjFxoRcclI"
+  },
+  {
+    "id": "_LjqEEhj9s8",
+    "title": "Jehovah Convention: Day 2 (Evening Session)",
+    "duration": "58:57",
+    "views": "7 views",
+    "published": "10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Evening session packed with dynamic preaching and worship.",
+    "thumbnail": "https://i.ytimg.com/vi/_LjqEEhj9s8/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=_LjqEEhj9s8"
+  },
+  {
+    "id": "bbl8sWDVRno",
+    "title": "Jehovah Convention: Day 2 (Morning Session)",
+    "duration": "1:02:31",
+    "views": "10 views",
+    "published": "10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Morning prayer and doctrinal session.",
+    "thumbnail": "https://i.ytimg.com/vi/bbl8sWDVRno/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=bbl8sWDVRno"
+  },
+  {
+    "id": "DPmY_O4V0nM",
+    "title": "Jehovah Convention: Day 1 Opening Session",
+    "duration": "1:12:56",
+    "views": "29 views",
+    "published": "10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Official opening ceremony and keynote address of the Jehovah Convention.",
+    "thumbnail": "https://i.ytimg.com/vi/DPmY_O4V0nM/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=DPmY_O4V0nM"
+  },
+  {
+    "id": "PhAwSRMpSD8",
+    "title": "Sunday Worship Service - November 9, 2025",
+    "duration": "58:31",
+    "views": "14 views",
+    "published": "10 months ago",
+    "category": "Sunday Services",
+    "description": "Sunday morning worship celebration and message.",
+    "thumbnail": "https://i.ytimg.com/vi/PhAwSRMpSD8/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=PhAwSRMpSD8"
+  },
+  {
+    "id": "BM-J-b-VOtk",
+    "title": "Sunday Worship Service - March 8, 2026",
+    "duration": "27:15",
+    "views": "20 views",
+    "published": "Streamed 6 months ago",
+    "category": "Sunday Services",
+    "description": "Sunday service recording featuring worship, prayer, and sermon.",
+    "thumbnail": "https://i.ytimg.com/vi/BM-J-b-VOtk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=BM-J-b-VOtk"
+  },
+  {
+    "id": "NFHgYl6TXPA",
+    "title": "Sunday Worship Service - February 22, 2026",
+    "duration": "1:46:31",
+    "views": "42 views",
+    "published": "Streamed 7 months ago",
+    "category": "Sunday Services",
+    "description": "Full Sunday morning worship service (1 hr 46 min).",
+    "thumbnail": "https://i.ytimg.com/vi/NFHgYl6TXPA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=NFHgYl6TXPA"
+  },
+  {
+    "id": "8j2jtWsAMFU",
+    "title": "Sunday Worship Service - February 15, 2026",
+    "duration": "15:33",
+    "views": "11 views",
+    "published": "Streamed 7 months ago",
+    "category": "Sunday Services",
+    "description": "Sunday morning worship celebration and communion.",
+    "thumbnail": "https://i.ytimg.com/vi/8j2jtWsAMFU/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=8j2jtWsAMFU"
+  },
+  {
+    "id": "o-kGHCyTkgg",
+    "title": "Discipleship Conference: Grand Finale - February 15, 2026",
+    "duration": "17:07",
+    "views": "38 views",
+    "published": "Streamed 7 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Closing session and final charges of the annual discipleship conference.",
+    "thumbnail": "https://i.ytimg.com/vi/o-kGHCyTkgg/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=o-kGHCyTkgg"
+  },
+  {
+    "id": "14wI6xWs3gw",
+    "title": "Sunday Worship Service - February 8, 2026",
+    "duration": "37:56",
+    "views": "14 views",
+    "published": "Streamed 7 months ago",
+    "category": "Sunday Services",
+    "description": "Complete Sunday morning worship gathering and preaching.",
+    "thumbnail": "https://i.ytimg.com/vi/14wI6xWs3gw/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=14wI6xWs3gw"
+  },
+  {
+    "id": "HBSzc2-wRIY",
+    "title": "Sunday Worship Celebration - February 1, 2026",
+    "duration": "2:23:53",
+    "views": "24 views",
+    "published": "Streamed 7 months ago",
+    "category": "Sunday Services",
+    "description": "First Sunday monthly celebration and communion service (2 hr 23 min).",
+    "thumbnail": "https://i.ytimg.com/vi/HBSzc2-wRIY/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=HBSzc2-wRIY"
+  },
+  {
+    "id": "Wy8oe5Iqr4w",
+    "title": "Sunday Worship Service - January 18, 2026",
+    "duration": "1:29:58",
+    "views": "23 views",
+    "published": "Streamed 8 months ago",
+    "category": "Sunday Services",
+    "description": "Full Sunday morning worship service (1 hr 30 min).",
+    "thumbnail": "https://i.ytimg.com/vi/Wy8oe5Iqr4w/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Wy8oe5Iqr4w"
+  },
+  {
+    "id": "nBAM18CWE7A",
+    "title": "New Year Crossover Service - January 1, 2026",
+    "duration": "26:08",
+    "views": "24 views",
+    "published": "Streamed 8 months ago",
+    "category": "Sunday Services",
+    "description": "Cross-over service into the New Year with covenant prayers and blessings.",
+    "thumbnail": "https://i.ytimg.com/vi/nBAM18CWE7A/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=nBAM18CWE7A"
+  },
+  {
+    "id": "vjs8fJrI9HI",
+    "title": "New Year's Eve Crossover Vigil - December 31, 2025",
+    "duration": "25:33",
+    "views": "16 views",
+    "published": "Streamed 8 months ago",
+    "category": "Sunday Services",
+    "description": "New Year's Eve vigil service of praise, prayer, and prophecy.",
+    "thumbnail": "https://i.ytimg.com/vi/vjs8fJrI9HI/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=vjs8fJrI9HI"
+  },
+  {
+    "id": "EmBa1wv70uw",
+    "title": "Eleyele Fire Crusade: Day 2 Revival Service",
+    "duration": "1:19:12",
+    "views": "39 views",
+    "published": "Streamed 8 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Outreach revival crusade at Eleyele (1 hr 19 min).",
+    "thumbnail": "https://i.ytimg.com/vi/EmBa1wv70uw/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=EmBa1wv70uw"
+  },
+  {
+    "id": "rKeXbR6zvZE",
+    "title": "Eleyele Fire Crusade: Day 1 Opening Revival",
+    "duration": "1:23:56",
+    "views": "35 views",
+    "published": "Streamed 8 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Opening night of the community revival crusade (1 hr 24 min).",
+    "thumbnail": "https://i.ytimg.com/vi/rKeXbR6zvZE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=rKeXbR6zvZE"
+  },
+  {
+    "id": "uzx8TNO39A0",
+    "title": "Annual Christmas Carol Celebration - December 24, 2025",
+    "duration": "1:09:24",
+    "views": "34 views",
+    "published": "Streamed 8 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Christmas Eve carol celebration featuring music and messages (1 hr 9 min).",
+    "thumbnail": "https://i.ytimg.com/vi/uzx8TNO39A0/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uzx8TNO39A0"
+  },
+  {
+    "id": "vL5aY0T8WSY",
+    "title": "Christmas Carol Service (Choral Highlights)",
+    "duration": "16:47",
+    "views": "28 views",
+    "published": "Streamed 8 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Choir presentations from the Christmas Carol celebration.",
+    "thumbnail": "https://i.ytimg.com/vi/vL5aY0T8WSY/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=vL5aY0T8WSY"
+  },
+  {
+    "id": "LxW2j6b3pjw",
+    "title": "Sunday Worship Service - December 21, 2025",
+    "duration": "1:08:08",
+    "views": "19 views",
+    "published": "Streamed 9 months ago",
+    "category": "Sunday Services",
+    "description": "Third Sunday of Advent worship celebration (1 hr 8 min).",
+    "thumbnail": "https://i.ytimg.com/vi/LxW2j6b3pjw/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=LxW2j6b3pjw"
+  },
+  {
+    "id": "y9hBdugn814",
+    "title": "Sunday Morning Service - December 14, 2025",
+    "duration": "17:21",
+    "views": "23 views",
+    "published": "Streamed 9 months ago",
+    "category": "Sunday Services",
+    "description": "Mid-December Sunday service.",
+    "thumbnail": "https://i.ytimg.com/vi/y9hBdugn814/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=y9hBdugn814"
+  },
+  {
+    "id": "LOjeR4i_rFk",
+    "title": "First Sunday Celebration Service - December 2025",
+    "duration": "1:19:30",
+    "views": "46 views",
+    "published": "Streamed 9 months ago",
+    "category": "Sunday Services",
+    "description": "First Sunday of December celebration and communion service (1 hr 19 min).",
+    "thumbnail": "https://i.ytimg.com/vi/LOjeR4i_rFk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=LOjeR4i_rFk"
+  },
+  {
+    "id": "mxoZGzOro18",
+    "title": "First Sunday Communion Teaching - December 2025",
+    "duration": "21:16",
+    "views": "76 views",
+    "published": "Streamed 9 months ago",
+    "category": "Sermons & Teachings",
+    "description": "Biblical teaching on the communion covenant.",
+    "thumbnail": "https://i.ytimg.com/vi/mxoZGzOro18/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=mxoZGzOro18"
+  },
+  {
+    "id": "DR9JVCFxD8E",
+    "title": "Jehovah Convention: Worship & Prophetic Ministration",
+    "duration": "29:44",
+    "views": "53 views",
+    "published": "Streamed 10 months ago",
+    "category": "Conferences & Conventions",
+    "description": "Special evening worship and prophetic ministry.",
+    "thumbnail": "https://i.ytimg.com/vi/DR9JVCFxD8E/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=DR9JVCFxD8E"
+  }
+];
