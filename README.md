@@ -20,7 +20,7 @@ Built with clean **HTML5**, **CSS3**, **vanilla JavaScript**, and a lightweight 
 
 - **Sundays:** Sunday Service — 8:00 AM to 12:00 PM
 - **Mondays:** Evening Prayers — 5:30 PM to 7:00 PM
-- **Wednesdays:** Bible Study — 6:30 PM
+- **Wednesdays:** Bible Study — 5:30 PM
 - **First Saturday of Every Month:** Transformation Hour (Empowerment Program)
 - **Second Week of Every Month:** Women Online Prayer
 - **Last Saturday of Every Month:** General Online Prayers
@@ -80,6 +80,6 @@ Built with clean **HTML5**, **CSS3**, **vanilla JavaScript**, and a lightweight 
 
 - **Address:** Christ Heritage Bus-Stop, Along Eleyele–Polytechnic Express Road, Eleyele, Ibadan, Oyo State, Nigeria
 - **Phone:** +234 803 497 9216 / +234 805 218 1510
-- **Email:** christ.heritage@yahoo.com
+- **Email:** christheritagetabernacle@gmail.com
 - **YouTube:** [@CHTMIbadanHQ](https://www.youtube.com/@CHTMIbadanHQ)
 - **Facebook:** [Christ Heritage Ministries](https://www.facebook.com/ChristHeritageMinistries/)

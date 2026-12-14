@@ -15,14 +15,14 @@
   <meta property="og:type"        content="website" />
   <meta property="og:title"       content="Welcome Home – Christ Heritage Tabernacle Ministries" />
   <meta property="og:description" content="Welcome to Christ Heritage Tabernacle Ministries — a warm, vibrant family of faith in Christ. Join us in person or online this Sunday." />
-  <meta property="og:image"       content="hero-poster.jpg" />
+  <meta property="og:image"       content="Church/church-wide.jpg" />
   <meta property="og:url"         content="" />
   <meta property="og:site_name"   content="Christ Heritage Tabernacle Ministries" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card"  content="summary_large_image" />
   <meta name="twitter:title" content="Welcome Home – Christ Heritage Tabernacle Ministries" />
-  <meta name="twitter:image" content="hero-poster.jpg" />
+  <meta name="twitter:image" content="Church/church-wide.jpg" />
 
   <!-- Favicon -->
   <link rel="icon" href="logo.jpg" type="image/jpeg" />
@@ -43,7 +43,7 @@
   <link rel="preload" as="image" href="logo.jpg" />
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=13" />
 </head>
 
 <body>
@@ -81,12 +81,11 @@
       <nav class="main-nav" aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="about.html">About</a></li>
-          <li><a href="ministries.html">Ministries</a></li>
           <li><a href="events.html">Events</a></li>
           <li><a href="messages.html">Messages</a></li>
           <li><a href="give.html">Give</a></li>
           <li><a href="visit.html">Visit</a></li>
-          <li><a href="prayer.html">Prayer</a></li>
+          <li><a href="branches.html">Branches</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
 
@@ -112,12 +111,11 @@
   <div class="mobile-menu-overlay" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
-    <a href="ministries.html">Ministries</a>
     <a href="events.html">Events &amp; Calendar</a>
     <a href="messages.html">Messages</a>
     <a href="give.html">Give Online</a>
     <a href="visit.html">Plan Your Visit</a>
-    <a href="prayer.html">Prayer Requests</a>
+          <a href="branches.html">Our Branches</a>
     <a href="contact.html">Contact Us</a>
   </div>
 
@@ -131,16 +129,17 @@
     <!-- High-bitrate crisp background video -->
     <video
       id="hero-video"
-      class="hero-video"
+      class="hero-video is-active"
       autoplay
       muted
       loop
       playsinline
-      poster="hero-poster.jpg"
+      poster="convention/thumbnails/IMG_7679.jpg"
       preload="auto"
       aria-hidden="true"
     >
-      <source src="01_congregation-wide.mp4" type="video/mp4" />
+      <source src="convention/IMG_7679.mp4" type="video/mp4" />
+      <source src="Upscaler-4K - Ultimate-01_congregation-wide.mp4" type="video/mp4" />
       Your browser does not support HTML5 video.
     </video>
 
@@ -158,14 +157,6 @@
       </div>
       <p class="hero-service-times"></p>
     </div>
-
-    <!-- Scroll Cue -->
-    <a href="#gatherings" class="scroll-cue" aria-label="Scroll down to explore">
-      <span>Scroll to explore</span>
-      <svg class="scroll-cue-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M7 10l5 5 5-5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
 
   </section>
 
@@ -188,7 +179,7 @@
             <h3 class="gathering-title">Sunday Service</h3>
             <div class="gathering-time-row">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
-              <span>8:00 AM to 12:00pm</span>
+              <span>8:00 AM</span>
             </div>
             <p class="gathering-desc">
               Experience passionate worship, heartfelt communion, and life-changing biblical preaching for the entire family. Heritage Kids services run concurrently.
@@ -207,14 +198,13 @@
             <h3 class="gathering-title">Wednesday Bible Study</h3>
             <div class="gathering-time-row">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
-              <span>Wednesdays at 6:30 PM</span>
+              <span>Wednesdays at 5:30 PM</span>
             </div>
             <p class="gathering-desc">
               Dive deep into the scriptures, grow in biblical wisdom, and be spiritually equipped through systematic expository Bible study in God's presence.
             </p>
           </div>
           <div class="gathering-actions">
-            <a href="messages.html" class="btn-primary">Bible Teachings</a>
             <a href="visit.html" class="btn-outline">Plan Midweek Visit</a>
           </div>
         </div>
@@ -233,7 +223,7 @@
             </p>
           </div>
           <div class="gathering-actions">
-            <a href="prayer.html" class="btn-primary">Join in Prayer</a>
+            <a href="contact.html" class="btn-primary">Contact Office</a>
             <a href="visit.html" class="btn-outline">Plan Your Visit</a>
           </div>
         </div>
@@ -249,11 +239,42 @@
     <div class="gateway-inner">
 
       <!-- Scripture Highlight -->
-      <div class="scripture-box">
-        <blockquote class="scripture-quote">
-          Come unto me, all ye that labour and are heavy laden, and I will give you rest.
-        </blockquote>
-        <cite class="scripture-ref">Matthew 11:28</cite>
+      <div class="scripture-box scripture-slideshow" role="region" aria-roledescription="carousel" aria-label="Scripture verses">
+        <div class="scripture-slides" aria-live="polite">
+          <figure class="scripture-slide is-active">
+            <blockquote class="scripture-quote">Come unto me, all ye that labour and are heavy laden, and I will give you rest.</blockquote>
+            <cite class="scripture-ref">Matthew 11:28</cite>
+          </figure>
+          <figure class="scripture-slide" aria-hidden="true">
+            <blockquote class="scripture-quote">For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</blockquote>
+            <cite class="scripture-ref">John 3:16</cite>
+          </figure>
+          <figure class="scripture-slide" aria-hidden="true">
+            <blockquote class="scripture-quote">The LORD is my shepherd; I shall not want.</blockquote>
+            <cite class="scripture-ref">Psalm 23:1</cite>
+          </figure>
+          <figure class="scripture-slide" aria-hidden="true">
+            <blockquote class="scripture-quote">I can do all things through Christ which strengtheneth me.</blockquote>
+            <cite class="scripture-ref">Philippians 4:13</cite>
+          </figure>
+          <figure class="scripture-slide" aria-hidden="true">
+            <blockquote class="scripture-quote">Trust in the LORD with all thine heart; and lean not unto thine own understanding.</blockquote>
+            <cite class="scripture-ref">Proverbs 3:5</cite>
+          </figure>
+          <figure class="scripture-slide" aria-hidden="true">
+            <blockquote class="scripture-quote">For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.</blockquote>
+            <cite class="scripture-ref">Jeremiah 29:11</cite>
+          </figure>
+          <figure class="scripture-slide" aria-hidden="true">
+            <blockquote class="scripture-quote">But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles.</blockquote>
+            <cite class="scripture-ref">Isaiah 40:31</cite>
+          </figure>
+          <figure class="scripture-slide" aria-hidden="true">
+            <blockquote class="scripture-quote">And we know that all things work together for good to them that love God, to them who are the called according to his purpose.</blockquote>
+            <cite class="scripture-ref">Romans 8:28</cite>
+          </figure>
+        </div>
+        <div class="scripture-dots" role="tablist" aria-label="Choose a verse"></div>
       </div>
 
       <!-- Section Header -->
@@ -276,15 +297,15 @@
           <span class="card-cta">Plan Your Sunday <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
         </a>
 
-        <!-- Ministries & Departments -->
-        <a href="ministries.html" class="gateway-card">
+        <!-- Our Branches & Locations -->
+        <a href="branches.html" class="gateway-card">
           <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
           </div>
-          <span class="card-tag">Community &amp; Service</span>
-          <h3 class="card-title">Ministries &amp; Departments</h3>
-          <p class="card-text">Find your place in Heritage Kids, NextGen Youth, Men of Valor, Women of Grace, Worship Choir, and Media.</p>
-          <span class="card-cta">View Departments <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          <span class="card-tag">One Family Worldwide</span>
+          <h3 class="card-title">Our Branches</h3>
+          <p class="card-text">Worship with us at our Eleyele Headquarters in Ibadan, or at our branches in Ologuneru, Apete, Lagos, and New York.</p>
+          <span class="card-cta">View Locations <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
         </a>
 
         <!-- Events & Calendar -->
@@ -320,17 +341,6 @@
           <span class="card-cta">Give Online <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
         </a>
 
-        <!-- Prayer & Pastoral Care -->
-        <a href="prayer.html" class="gateway-card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 2c1.1 0 2 .9 2 2v2.1c3.4.7 6 3.7 6 7.4v4l2 2v1H2v-1l2-2v-4c0-3.7 2.6-6.7 6-7.4V4c0-1.1.9-2 2-2zm0 20c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2z"/></svg>
-          </div>
-          <span class="card-tag">We Are Here For You</span>
-          <h3 class="card-title">Prayer &amp; Pastoral Care</h3>
-          <p class="card-text">Submit a confidential prayer request and let our pastoral team and intercessors stand with you in faith.</p>
-          <span class="card-cta">Request Prayer <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-        </a>
-
       </div>
     </div>
   </section>
@@ -345,9 +355,9 @@
   <section class="pastor-welcome-section" aria-label="Welcome from the Pastors">
     <div class="pastor-welcome-inner">
       <div class="pastor-photo-wrap">
-        <img src="pastor_1.jpg" alt="Rev. James Morakinyo preaching at Christ Heritage Tabernacle Ministries" loading="lazy" />
+        <img src="pastors/pastors-2.jpg" alt="Rev. James Morakinyo and Pastor (Mrs.) Adesola Morakinyo, Senior Pastors of Christ Heritage Tabernacle Ministries" loading="lazy" />
         <div class="pastor-photo-overlay">
-          <span>Rev. James Morakinyo &bull; Senior / General Pastor</span>
+          <span>Rev. James &amp; Pastor (Mrs.) Adesola Morakinyo &bull; Senior Pastors</span>
         </div>
       </div>
 
@@ -358,8 +368,19 @@
           Welcome to Christ Heritage Tabernacle Ministries. We believe church is not just a building or an event on Sunday — it is a loving, Christ-centered family where every soul is valued, every prayer is heard, and God's power is experienced.
         </p>
         <p>
-          Under the pastoral leadership of Rev. James Morakinyo and Pastor (Mrs.) Adesola Morakinyo, our mission is to disciple believers, raise spirit-filled worshipers, and impact our city and generation for Jesus Christ. Come as you are and grow in grace with us.
+          Under the pastoral leadership of Rev. James Morakinyo and Pastor (Mrs.) Adesola Morakinyo, our mission is <strong>preaching, warning and teaching every man in all wisdom; that we may present every Man perfect in Christ Jesus.</strong>
         </p>
+        <div style="background: var(--color-cream-surface); border: 1px solid var(--color-cream-border); border-radius: 12px; padding: 1.15rem 1.35rem; margin: 1rem 0 1.25rem;">
+          <div style="font-family: var(--font-headline); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-sky-blue); margin-bottom: 0.5rem;">
+            Our Vision (Isaiah 49:1–26)
+          </div>
+          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.9rem; color: #334155; line-height: 1.55;">
+            <li>&bull; To Rescue men from darkness to light</li>
+            <li>&bull; To Disciple and Train Men until they discover their ministries</li>
+            <li>&bull; Raising Men as Men of Dignity and Honor</li>
+            <li>&bull; To prepare Men for the coming of the Lord through life of Purity, Power and Praise</li>
+          </ul>
+        </div>
         <div class="pastor-signature">
           — Rev. James &amp; Pastor (Mrs.) Adesola Morakinyo
         </div>
@@ -373,48 +394,20 @@
 
 
   <!-- =======================================================================
-       QUICK PRAYER REQUEST CARD
+       CLOSING "JOIN US THIS SUNDAY" CALL-TO-ACTION BANNER
        ======================================================================= -->
-  <section class="home-prayer-section" id="home-prayer" aria-label="Submit Prayer Request">
-    <div class="gatherings-inner">
-      <div class="church-form-card">
-        <div style="text-align: center; margin-bottom: 2rem;">
-          <span class="gateway-subtitle">Need God to Move?</span>
-          <h2 class="gateway-title" style="font-size: clamp(1.75rem, 3vw, 2.25rem); margin-bottom: 0.75rem;">Send Us a Prayer Request</h2>
-          <p style="color: #475569; font-size: 0.9375rem; max-width: 540px; margin: 0 auto;">
-            Our dedicated prayer intercessors lift every request before God. All prayer points are treated with strict confidentiality.
-          </p>
-        </div>
-
-        <div id="home-prayer-alert" class="form-success-alert">
-          ✓ Your prayer request has been received. Our pastoral prayer team is lifting you up before God.
-        </div>
-
-        <form id="home-prayer-form" onsubmit="event.preventDefault(); document.getElementById('home-prayer-alert').style.display='block'; this.reset();">
-          <div class="church-form-grid">
-            <div class="form-group">
-              <label class="form-label" for="home-prayer-name">Your Name</label>
-              <input type="text" id="home-prayer-name" class="form-input" placeholder="e.g. Brother John" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="home-prayer-email">Email or Phone (Optional)</label>
-              <input type="text" id="home-prayer-email" class="form-input" placeholder="For pastoral follow-up" />
-            </div>
-            <div class="form-group full-width">
-              <label class="form-label" for="home-prayer-request">How can we pray for you?</label>
-              <textarea id="home-prayer-request" class="form-textarea" placeholder="Share your healing, breakthrough, family, or spiritual request..." required></textarea>
-            </div>
-            <div class="form-group full-width">
-              <div class="form-checkbox-row">
-                <input type="checkbox" id="home-prayer-private" />
-                <label for="home-prayer-private">Keep strictly confidential (Pastor only)</label>
-              </div>
-            </div>
-            <div class="form-group full-width" style="margin-top: 1rem; text-align: center;">
-              <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Submit Prayer Request</button>
-            </div>
-          </div>
-        </form>
+  <section class="home-cta-banner" aria-label="Join us this Sunday" style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); padding: clamp(4rem, 7vw, 5.5rem) clamp(1.25rem, 4vw, 3rem); text-align: center; color: #FFFFFF;">
+    <div style="max-width: 780px; margin: 0 auto;">
+      <span style="display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-gold); margin-bottom: 1rem;">✦ You Belong Here ✦</span>
+      <h2 style="font-family: var(--font-headline); font-weight: 800; font-size: clamp(1.9rem, 3.6vw, 2.75rem); line-height: 1.18; color: #FFFFFF; margin-bottom: 1rem;">
+        We'd Love to Welcome You This Sunday at 8:00 AM
+      </h2>
+      <p style="font-size: 1.05rem; line-height: 1.65; color: rgba(255, 255, 255, 0.85); max-width: 620px; margin: 0 auto 2.25rem;">
+        Join our church family at our Eleyele Headquarters in Ibadan — or at any of our branches in Ologuneru, Apete, Lagos, and New York.
+      </p>
+      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a href="visit.html" class="btn-primary">Plan Your Visit</a>
+        <a href="branches.html" class="btn-outline">Our Branches</a>
       </div>
     </div>
   </section>
@@ -426,6 +419,7 @@
   <footer class="site-footer" role="contentinfo">
     <div class="footer-inner">
       <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link" aria-label="Christ Heritage Tabernacle Ministries Home"><img src="logo.jpg" alt="Christ Heritage Tabernacle Ministries logo" class="footer-logo" width="220" height="72" /></a>
         <h3>Christ Heritage Tabernacle Ministries</h3>
         <p>A church committed to worship, community, and spreading the transformative love of Christ.</p>
         <p style="color: var(--color-gold); font-weight: 500;">Your family in faith and grace.</p>
@@ -435,12 +429,11 @@
         <div class="footer-links">
           <a href="index.html">Home</a>
           <a href="about.html">About Us</a>
-          <a href="ministries.html">Ministries</a>
           <a href="events.html">Yearly Calendar</a>
           <a href="messages.html">Sermons &amp; Media</a>
           <a href="give.html">Give Online</a>
           <a href="visit.html">Plan Your Visit</a>
-          <a href="prayer.html">Prayer Requests</a>
+          <a href="branches.html">Our Branches</a>
           <a href="contact.html">Contact Us</a>
         </div>
       </div>
@@ -448,11 +441,11 @@
         <h4>Service Times</h4>
         <div class="footer-service-times">
           <p>Sundays</p>
-          <strong>Sunday Service: 8:00 AM to 12:00pm</strong>
+          <strong>Sunday Service: 8:00 AM</strong>
           <p style="margin-top: 0.75rem;">Mondays</p>
           <strong>Evening Prayers: 5:30pm – 7:00pm</strong>
           <p style="margin-top: 0.75rem;">Midweek</p>
-          <strong>Bible Study: Wed 6:30 PM</strong>
+          <strong>Bible Study: Wed 5:30 PM</strong>
           <p style="margin-top: 0.75rem;">Monthly Empowerment</p>
           <strong>Transformation Hour: 1st Saturday</strong>
           <p style="margin-top: 0.75rem;">Online Prayers</p>
@@ -462,15 +455,31 @@
       <div class="footer-column">
         <h4>Connect &amp; Visit</h4>
         <div class="footer-links">
-          <p style="font-size: 0.8125rem; color: #475569; line-height: 1.45; margin-bottom: 0.5rem;">
-            Christ Heritage Bus-Stop, Along Eleyele–Polytechnic Express Road, Eleyele, Ibadan, Oyo State, Nigeria
+          <p class="footer-contact-item" style="font-size: 0.8125rem; margin-bottom: 0.35rem;">
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+            <span>Christ Heritage Bus-Stop, Along Eleyele–Polytechnic Express Road, Eleyele, Ibadan, Oyo State, Nigeria</span>
           </p>
-          <a href="tel:+2348034979216">+234 803 497 9216</a>
-          <a href="tel:+2348052181510">+234 805 218 1510</a>
-          <a href="mailto:christ.heritage@yahoo.com">christ.heritage@yahoo.com</a>
-          <div style="display: flex; gap: 0.85rem; margin-top: 0.5rem;">
-            <a href="https://www.youtube.com/@CHTMIbadanHQ" target="_blank" rel="noopener" style="color: var(--color-gold);">YouTube</a>
-            <a href="https://www.facebook.com/ChristHeritageMinistries/" target="_blank" rel="noopener" style="color: var(--color-gold);">Facebook</a>
+          <a href="tel:+2348034979216" class="footer-contact-item">
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <span>+234 803 497 9216</span>
+          </a>
+          <a href="tel:+2348052181510" class="footer-contact-item">
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <span>+234 805 218 1510</span>
+          </a>
+          <a href="mailto:christheritagetabernacle@gmail.com" class="footer-contact-item">
+            <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>christheritagetabernacle@gmail.com</span>
+          </a>
+          <div class="footer-social-links">
+            <a href="https://www.youtube.com/@CHTMIbadanHQ" target="_blank" rel="noopener" class="footer-social-link is-youtube" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+              <span>YouTube</span>
+            </a>
+            <a href="https://www.facebook.com/ChristHeritageMinistries/" target="_blank" rel="noopener" class="footer-social-link is-facebook" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+              <span>Facebook</span>
+            </a>
           </div>
         </div>
       </div>
@@ -482,7 +491,9 @@
   </footer>
 
   <!-- Main JavaScript -->
-  <script src="js/main.js" defer></script>
+  <script src="js/main.js?v=8" defer></script>
+  <script src="js/convention-slideshow.js?v=9" defer></script>
+  <script src="js/scripture-slideshow.js?v=2" defer></script>
 
 </body>
 </html>

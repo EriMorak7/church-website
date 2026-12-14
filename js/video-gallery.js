@@ -325,15 +325,15 @@
     const YOUTUBE_CHANNEL_ID = 'UCRfzy_S2xXFXR_eZXDZjDBw';
 
     async function syncWithYouTube(force = false) {
-      if (!syncStatusText) return;
-
       if (btnSyncRefresh) {
         btnSyncRefresh.classList.add('is-syncing');
       }
       if (btnSyncLabel) {
         btnSyncLabel.textContent = 'Syncing...';
       }
-      syncStatusText.textContent = 'Fetching latest uploads from YouTube...';
+      if (syncStatusText) {
+        syncStatusText.textContent = 'Fetching latest uploads from YouTube...';
+      }
 
       let fetchedVideos = [];
 
@@ -433,14 +433,18 @@
         renderGallery();
 
         const timeStr = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-        if (newCount > 0) {
-          syncStatusText.textContent = `Auto-synced with YouTube: ${newCount} new upload${newCount === 1 ? '' : 's'} added (Checked ${timeStr})`;
-        } else {
-          syncStatusText.textContent = `Auto-synced with YouTube: All ${videos.length} videos are up to date (Checked ${timeStr})`;
+        if (syncStatusText) {
+          if (newCount > 0) {
+            syncStatusText.textContent = `Auto-synced with YouTube: ${newCount} new upload${newCount === 1 ? '' : 's'} added (Checked ${timeStr})`;
+          } else {
+            syncStatusText.textContent = `Auto-synced with YouTube: All ${videos.length} videos are up to date (Checked ${timeStr})`;
+          }
         }
       } else {
         const timeStr = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-        syncStatusText.textContent = `Live catalog active: ${videos.length} messages loaded (Checked ${timeStr})`;
+        if (syncStatusText) {
+          syncStatusText.textContent = `Live catalog active: ${videos.length} messages loaded (Checked ${timeStr})`;
+        }
       }
 
       if (btnSyncRefresh) {
