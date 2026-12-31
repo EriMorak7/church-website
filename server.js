@@ -312,7 +312,7 @@ function parseFeedXml(xml) {
       }
 
       const viewsCount = viewsMatch ? parseInt(viewsMatch[1], 10) : 0;
-      const viewsText = viewsCount ? `${viewsCount.toLocaleString()} views` : '';
+      const viewsText = viewsCount === 1 ? '1 view' : (viewsCount > 1 ? `${viewsCount.toLocaleString()} views` : '0 views');
 
       items.push({
         id: id,

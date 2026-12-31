@@ -404,9 +404,9 @@
 
         fetchedVideos.forEach(fetched => {
           if (existingMap.has(fetched.id)) {
-            // Update metadata like views or category if missing
+            // Always update views with fresh live count from YouTube
             const existing = existingMap.get(fetched.id);
-            if (fetched.views && !existing.views) existing.views = fetched.views;
+            if (fetched.views) existing.views = fetched.views;
             if (fetched.published && !existing.published) existing.published = fetched.published;
           } else {
             // Brand new video uploaded to YouTube!
