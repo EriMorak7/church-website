@@ -2,10 +2,190 @@
    Christ Heritage Tabernacle Ministries – Curated Channel Videos
    Minimalist & Clean Monochromatic Catalog
    Channel: https://youtube.com/@chtmibadanhq
-   Total Videos: 48
+   Total Videos: 63
    ========================================================================== */
 
 window.CHURCH_VIDEOS = [
+  {
+    "id": "hZDTARUOd4k",
+    "title": "Be Thankful, Be Grateful, Be Praiseful | Last Sunday of 2026",
+    "category": "Prevailing Prayer",
+    "published": "Dec 27, 2026",
+    "publishedISO": "2026-12-27T13:14:06+00:00",
+    "duration": "2:41:00",
+    "views": "50 views",
+    "description": "As 2026 comes to a close, we look back on God's faithfulness with thanksgiving, gratitude and praise. Watch our last Sunday service of the year at Christ Heritage Tabernacle Ministries, Ibadan.",
+    "thumbnail": "https://i.ytimg.com/vi/hZDTARUOd4k/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=hZDTARUOd4k"
+  },
+  {
+    "id": "RUNnzawzXEA",
+    "title": "Christ Heritage Tabernacle Ministries Sunday Service",
+    "category": "Sunday Services",
+    "published": "Dec 21, 2026",
+    "publishedISO": "2026-12-21T18:06:43+00:00",
+    "duration": "24:02",
+    "views": "33 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/RUNnzawzXEA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=RUNnzawzXEA"
+  },
+  {
+    "id": "m3avPQcFVRY",
+    "title": "Christ Heritage Tabernacle Ministries Ibadan is live",
+    "category": "Sermons & Teachings",
+    "published": "Dec 21, 2026",
+    "publishedISO": "2026-12-21T00:12:10+00:00",
+    "duration": "1:04:06",
+    "views": "317 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/m3avPQcFVRY/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=m3avPQcFVRY"
+  },
+  {
+    "id": "rOHDTDk7FEY",
+    "title": "Christ Heritage Tabernacle Ministries Ibadan is live",
+    "category": "Sermons & Teachings",
+    "published": "Dec 20, 2026",
+    "publishedISO": "2026-12-20T22:17:11+00:00",
+    "duration": "1:00:15",
+    "views": "859 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/rOHDTDk7FEY/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=rOHDTDk7FEY"
+  },
+  {
+    "id": "3oP5y0AmY0E",
+    "title": "LIGHTING UP YOUR ENVIRONMENT II",
+    "category": "Sermons & Teachings",
+    "published": "Dec 17, 2026",
+    "publishedISO": "2026-12-17T06:46:05+00:00",
+    "duration": "42:28",
+    "views": "791 views",
+    "description": "Wednesday Bible Study and Holy Communion Service",
+    "thumbnail": "https://i.ytimg.com/vi/3oP5y0AmY0E/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=3oP5y0AmY0E"
+  },
+  {
+    "id": "2-V8fvyO4Hk",
+    "title": "LIGHTING UP YOUR ENVIRONMENT",
+    "category": "Sermons & Teachings",
+    "published": "Dec 14, 2026",
+    "publishedISO": "2026-12-14T06:14:52+00:00",
+    "duration": "2:25:30",
+    "views": "1,004 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/2-V8fvyO4Hk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=2-V8fvyO4Hk"
+  },
+  {
+    "id": "ay4kwszR1RQ",
+    "title": "Prevailing wisdom for reigning in life",
+    "category": "Sermons & Teachings",
+    "published": "Dec 7, 2026",
+    "publishedISO": "2026-12-06T23:26:58+00:00",
+    "duration": "2:19:28",
+    "views": "1,320 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/ay4kwszR1RQ/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ay4kwszR1RQ"
+  },
+  {
+    "id": "wbCl1rZU4oc",
+    "title": "Prevailing prayer in a time like this",
+    "category": "Prevailing Prayer",
+    "published": "Dec 3, 2026",
+    "publishedISO": "2026-12-03T06:19:53+00:00",
+    "duration": "26:53",
+    "views": "484 views",
+    "description": "Christ Heritage Tabernacle Ministries Bible Study and Holy Communion Service",
+    "thumbnail": "https://i.ytimg.com/vi/wbCl1rZU4oc/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=wbCl1rZU4oc"
+  },
+  {
+    "id": "5jn4i_L78tA",
+    "title": "Reigning in Life  The Power of Persistent Prayer",
+    "category": "Prevailing Prayer",
+    "published": "Dec 1, 2026",
+    "publishedISO": "2026-12-01T11:33:13+00:00",
+    "duration": "0:46",
+    "views": "52 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/5jn4i_L78tA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=5jn4i_L78tA"
+  },
+  {
+    "id": "s1MlHPE6YbA",
+    "title": "Trusting God's Plan from Beginning to End",
+    "category": "Sermons & Teachings",
+    "published": "Dec 1, 2026",
+    "publishedISO": "2026-12-01T11:17:17+00:00",
+    "duration": "0:38",
+    "views": "124 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/s1MlHPE6YbA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=s1MlHPE6YbA"
+  },
+  {
+    "id": "TZe93hZoxfw",
+    "title": "Christ Heritage Tabernacle Ministries Ibadan is live",
+    "category": "Sermons & Teachings",
+    "published": "Nov 30, 2026",
+    "publishedISO": "2026-11-29T23:19:13+00:00",
+    "duration": "51:11",
+    "views": "173 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/TZe93hZoxfw/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=TZe93hZoxfw"
+  },
+  {
+    "id": "NQb96aMiX8w",
+    "title": "Christ Heritage Tabernacle Ministries Ibadan is live",
+    "category": "Sermons & Teachings",
+    "published": "Nov 29, 2026",
+    "publishedISO": "2026-11-29T22:14:41+00:00",
+    "duration": "33:41",
+    "views": "867 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/NQb96aMiX8w/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=NQb96aMiX8w"
+  },
+  {
+    "id": "QSdHJ3k09lE",
+    "title": "29th November Sunday service",
+    "category": "Sunday Services",
+    "published": "Nov 29, 2026",
+    "publishedISO": "2026-11-29T10:19:17+00:00",
+    "duration": "15:06",
+    "views": "428 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/QSdHJ3k09lE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=QSdHJ3k09lE"
+  },
+  {
+    "id": "HvL3N87nanQ",
+    "title": "Christ Heritage Tabernacle Ministries Ibadan is live",
+    "category": "Sermons & Teachings",
+    "published": "Nov 29, 2026",
+    "publishedISO": "2026-11-29T10:19:05+00:00",
+    "duration": "3:25",
+    "views": "156 views",
+    "description": "LAST SUNDAY IN NOVEMBER",
+    "thumbnail": "https://i.ytimg.com/vi/HvL3N87nanQ/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=HvL3N87nanQ"
+  },
+  {
+    "id": "nXZ5feQGBYA",
+    "title": "Christ Heritage Tabernacle Ministries Jehovah Convention Thanksgiving",
+    "category": "Sunday Services",
+    "published": "Nov 23, 2026",
+    "publishedISO": "2026-11-23T00:54:25+00:00",
+    "duration": "1:30:39",
+    "views": "579 views",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/nXZ5feQGBYA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=nXZ5feQGBYA"
+  },
   {
     "id": "M5GZL3WZF6Y",
     "title": "Prevailing Prayer: Destiny Recovery (Part 4)",
