@@ -7,7 +7,38 @@
   'use strict';
 
   // Base video collection from curated archive
-  let videos = Array.isArray(window.CHURCH_VIDEOS) ? [...window.CHURCH_VIDEOS] : [];
+  const baseVideos = Array.isArray(window.CHURCH_VIDEOS) ? window.CHURCH_VIDEOS : [];
+  const archiveOrder = new Map(baseVideos.map((v, idx) => [v.id, idx]));
+  let videos = [...baseVideos];
+
+  // Helper: extract exact timestamp in ms for dated videos (returns null for relative labels like "2 weeks ago")
+  function getVideoTimestamp(v) {
+    if (!v) return null;
+    if (v.publishedISO) {
+      const t = Date.parse(v.publishedISO);
+      if (!Number.isNaN(t)) return t;
+    }
+    if (v.published && !/ago$/i.test(v.published.trim())) {
+      const t = Date.parse(v.published);
+      if (!Number.isNaN(t)) return t;
+    }
+    return null;
+  }
+
+  // Comparator for "Newest First": dated YouTube uploads descending, then curated archive order
+  function compareNewestFirst(a, b) {
+    const tsA = getVideoTimestamp(a);
+    const tsB = getVideoTimestamp(b);
+    if (tsA !== null && tsB !== null && tsA !== tsB) {
+      return tsB - tsA;
+    }
+    if (tsA !== null && tsB === null) return -1;
+    if (tsA === null && tsB !== null) return 1;
+
+    const idxA = archiveOrder.has(a.id) ? archiveOrder.get(a.id) : Number.MAX_SAFE_INTEGER;
+    const idxB = archiveOrder.has(b.id) ? archiveOrder.get(b.id) : Number.MAX_SAFE_INTEGER;
+    return idxA - idxB;
+  }
 
   // LocalStorage keys for live sync persistence
   const STORAGE_KEY_VIDEOS = 'chtm_synced_videos_v2';
@@ -27,6 +58,8 @@
   } catch (err) {
     console.warn('Could not read cached videos:', err);
   }
+
+  videos.sort(compareNewestFirst);
 
   /* ========================================================================
      MESSAGES PAGE: GALLERY, SEARCH, FILTERS, PAGINATION, MODAL
@@ -102,6 +135,8 @@
         filtered.sort((a, b) => parseDuration(b.duration) - parseDuration(a.duration));
       } else if (currentSort === 'most-viewed') {
         filtered.sort((a, b) => parseViews(b.views) - parseViews(a.views));
+      } else {
+        filtered.sort(compareNewestFirst);
       }
 
       return filtered;
@@ -373,6 +408,7 @@
                 }
 
                 const pubDate = item.pubDate ? new Date(item.pubDate) : new Date();
+                const publishedISO = !Number.isNaN(pubDate.getTime()) ? pubDate.toISOString() : null;
                 const formattedPublished = pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 
                 return {
@@ -380,6 +416,7 @@
                   title: title,
                   category: category,
                   published: formattedPublished,
+                  publishedISO: publishedISO,
                   duration: 'Full Service',
                   views: '',
                   description: item.description || '',
@@ -404,9 +441,10 @@
 
         fetchedVideos.forEach(fetched => {
           if (existingMap.has(fetched.id)) {
-            // Always update views with fresh live count from YouTube
+            // Always update views and exact ISO publish timestamp from YouTube
             const existing = existingMap.get(fetched.id);
             if (fetched.views) existing.views = fetched.views;
+            if (fetched.publishedISO) existing.publishedISO = fetched.publishedISO;
             if (fetched.published && !existing.published) existing.published = fetched.published;
           } else {
             // Brand new video uploaded to YouTube!
@@ -415,10 +453,11 @@
           }
         });
 
-        // Prepend brand new videos to the front of the catalog
+        // Merge brand new videos and keep newest-first chronological order
         if (brandNewItems.length > 0) {
           videos = [...brandNewItems, ...videos];
         }
+        videos.sort(compareNewestFirst);
 
         // Cache combined list in localStorage
         try {
