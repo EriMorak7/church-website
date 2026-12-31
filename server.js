@@ -245,91 +245,9 @@ let youtubeCache = {
 };
 const CACHE_TTL_MS = 10 * 60 * 1000;
 
-function fetchYoutubeFeed(channelId) {
-  return new Promise((resolve, reject) => {
-    const feedUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-    const req = https.get(feedUrl, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-        'Accept': 'application/atom+xml,application/xml,text/xml'
-      }
-    }, (res) => {
-      let data = '';
-      res.on('data', chunk => data += chunk);
-      res.on('end', () => {
-        if (res.statusCode >= 200 && res.statusCode < 300) {
-          resolve(data);
-        } else {
-          reject(new Error(`YouTube returned status ${res.statusCode}`));
-        }
-      });
-    });
-
-    req.on('error', reject);
-    req.setTimeout(8000, () => {
-      req.destroy();
-      reject(new Error('YouTube feed request timed out'));
-    });
-  });
-}
-
-function parseFeedXml(xml) {
-  const items = [];
-  const entryRegex = /<entry>([\s\S]*?)<\/entry>/g;
-  let match;
-
-  while ((match = entryRegex.exec(xml)) !== null) {
-    const entry = match[1];
-    const idMatch = entry.match(/<yt:videoId>([^<]+)<\/yt:videoId>/);
-    const titleMatch = entry.match(/<title>([^<]+)<\/title>/);
-    const pubMatch = entry.match(/<published>([^<]+)<\/published>/);
-    const descMatch = entry.match(/<media:description>([\s\S]*?)<\/media:description>/);
-    const viewsMatch = entry.match(/<media:statistics views="([^"]+)"/);
-
-    if (idMatch && titleMatch) {
-      const id = idMatch[1].trim();
-      let title = titleMatch[1].trim();
-      title = title.replace(/&amp;/g, '&')
-                   .replace(/&lt;/g, '<')
-                   .replace(/&gt;/g, '>')
-                   .replace(/&quot;/g, '"')
-                   .replace(/&#39;/g, "'");
-
-      const pubDate = pubMatch ? new Date(pubMatch[1]) : new Date();
-      const formattedPublished = pubDate.toLocaleDateString('en-US', {
-        month: 'short',
-        day: 'numeric',
-        year: 'numeric'
-      });
-
-      let category = 'Sermons & Teachings';
-      if (/prayer|praise|intercession|siege|vigil|deliverance|healing|night|warfare/i.test(title)) {
-        category = 'Prevailing Prayer';
-      } else if (/sunday|communion|celebration|worship|thanksgiving/i.test(title)) {
-        category = 'Sunday Services';
-      } else if (/convention|conference|assembly|eschatology|summit|seminar/i.test(title)) {
-        category = 'Conferences & Conventions';
-      }
-
-      const viewsCount = viewsMatch ? parseInt(viewsMatch[1], 10) : 0;
-      const viewsText = viewsCount === 1 ? '1 view' : (viewsCount > 1 ? `${viewsCount.toLocaleString()} views` : '0 views');
-
-      items.push({
-        id: id,
-        title: title,
-        category: category,
-        published: formattedPublished,
-        publishedISO: pubMatch ? pubMatch[1] : null,
-        duration: 'Full Service',
-        views: viewsText,
-        description: descMatch ? descMatch[1].trim() : '',
-        thumbnail: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
-        url: `https://www.youtube.com/watch?v=${id}`
-      });
-    }
-  }
-
-  return items;
+async function fetchYoutubeVideosWithDurations(channelId) {
+  const { fetchYouTubeVideos } = await import('./lib/youtube-feed.mjs');
+  return fetchYouTubeVideos(channelId);
 }
 
 function getStaticVideosFallback() {
@@ -436,8 +354,7 @@ const server = http.createServer(async (req, res) => {
     }
 
     try {
-      const xml = await fetchYoutubeFeed(YOUTUBE_CHANNEL_ID);
-      const videos = parseFeedXml(xml);
+      const videos = await fetchYoutubeVideosWithDurations(YOUTUBE_CHANNEL_ID);
 
       if (videos.length > 0) {
         youtubeCache.timestamp = now;

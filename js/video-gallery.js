@@ -441,9 +441,10 @@
 
         fetchedVideos.forEach(fetched => {
           if (existingMap.has(fetched.id)) {
-            // Always update views and exact ISO publish timestamp from YouTube
+            // Always update views, duration, and exact ISO publish timestamp from YouTube
             const existing = existingMap.get(fetched.id);
             if (fetched.views) existing.views = fetched.views;
+            if (fetched.duration && fetched.duration !== 'Full Service') existing.duration = fetched.duration;
             if (fetched.publishedISO) existing.publishedISO = fetched.publishedISO;
             if (fetched.published && !existing.published) existing.published = fetched.published;
           } else {
